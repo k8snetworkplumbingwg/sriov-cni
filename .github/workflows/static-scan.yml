@@ -1,0 +1,32 @@
+name: Go-static-analysis
+on: [push, pull_request]
+jobs:
+  golangci:
+    name: Lint
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version: "1.26.x"
+      - uses: actions/checkout@v7
+      - name: run make lint
+        run: make lint
+  shellcheck:
+    name: Shellcheck
+    runs-on: ubuntu-24.04
+    steps:
+    - uses: actions/checkout@v7
+    - name: Run ShellCheck
+      uses: ludeeus/action-shellcheck@master
+      with:
+        check_together: yes
+  hadolint:
+    runs-on: ubuntu-24.04
+    name: Hadolint
+    steps:
+    - uses: actions/checkout@v7
+    - uses: hadolint/hadolint-action@v3.5.0
+      name: Run Hadolint
+      with:
+       dockerfile: Dockerfile
