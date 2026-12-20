@@ -7,7 +7,7 @@ require (
 	github.com/containernetworking/plugins v1.10.0
 	github.com/k8snetworkplumbingwg/cni-log v0.0.0-20260713133559-c473b802cf27
 	github.com/onsi/ginkgo/v2 v2.36.0
-	github.com/onsi/gomega v1.44.0
+	github.com/onsi/gomega v1.46.0
 	github.com/stretchr/testify v1.12.1
 	github.com/vishvananda/netlink v1.3.2-0.20260629151558-4e35dc940f49
 	golang.org/x/net v0.65.0
