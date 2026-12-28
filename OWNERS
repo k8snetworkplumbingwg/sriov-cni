@@ -1,8 +1,14 @@
-## ADMINS: People who control settings for the repo.
-adrianchiris
-dougbtv
-
-## Maintainers: People who can merge code in this repo.
-zeeke
-SchSeba
-Eoghan1232
+approvers:
+  - zeeke
+  - SchSeba
+  - adrianchiris
+  - rollandf
+  - e0ne
+reviewers:
+  - adrianchiris
+  - dougbtv
+  - zeeke
+  - SchSeba
+  - Eoghan1232
+  - rollandf
+  - e0ne
